@@ -1,5 +1,5 @@
 ## Multitude of implementations
-Non terminal types limit serialization in quite some ways. When an field of some type is encountered that can have multiple implementations, the object to create cannot be statically inferred. kfunnels accommodates for that by inquiring back on the module, where types are dynamically decided upon. As the type is open, another module may provide a funneler that can handle a new derived type.
+Non terminal [[type]]s limit serialization in quite some ways. When a field of some type is encountered that can have multiple implementations, the object to create cannot be statically inferred. kfunnels accommodates for that by inquiring back on the module, where types are dynamically decided upon. As the type is open, another module may provide a funneler that can handle a new derived type.
 
 ## In (de)-serialization
 Serialized data formats must carry type information if the type is not terminal. The data-class `Type` provides a property to check for that case. If a type is not terminal, it must be serialized along with the data, and upon serialization, `Substitute` must be returned for a nested element so that a proper funneler is selected. A good example is the list serializer, where for an input object, the actual type is determined, and sequenced into the stream.
