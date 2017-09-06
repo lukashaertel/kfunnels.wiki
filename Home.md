@@ -9,7 +9,7 @@ How an object is written is generally defined by the annotation generated funnel
 ### Customizing what decomposition is used
 Decomposition is usually provided by the proper module, but if a different variant is required, [[module]]s can override default behavior.  
 
-## Handling types that cannot be inferred
+### Handling types that cannot be inferred
 Inference cannot detect all types that are required, for configuration options see [[Type]].
 
 ## Use cases
