@@ -5,7 +5,7 @@ Sinks define how a funneler can write an object. The funneler takes all the obje
 ### Structure
 Primitives are given as is, and nested objects are in turn fed to another pass of funneling, indicated to the prior sink with `beginNested`, and marked at the end with `endNested`. The entire object that is fed to the sink is also indicated by `begin` and `end`.
 
-For nested structures, a sink may also decide to skip funneling by returning `false` in the corresponding call; in that case it should take the passed `value` into account. This is useful when a sink for example writes a data structure in the VM, where further serialization is not necessary, `MapSink` is a good example.
+For all object structures, a sink may also decide to skip funneling by returning `false` in the corresponding call; in that case it should take the passed `value` into account. This is useful when a sink for example writes a data structure in the VM, where further serialization is not necessary, `MapSink` is a good example.
 
 ### Types
 As highlighted in [[non terminal types]], sinks need to take account of types that can not be uniquely identified at static analysis. They should at that point provide a hint for `Source` that a different type might be used.
