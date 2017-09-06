@@ -8,7 +8,7 @@ Primitives are given as is, and nested objects are in turn fed to another pass o
 For all object structures, a sink may also decide to skip funneling by returning `false` in the corresponding call; in that case it should take the passed `value` into account. This is useful when a sink for example writes a data structure in the VM, where further serialization is not necessary, `MapSink` is a good example.
 
 ### Types
-As highlighted in [[non terminal types]], sinks need to take account of types that can not be uniquely identified at static analysis. They should at that point provide a hint for `Source` that a different type might be used.
+As highlighted in [[non terminal types]], sinks need to take account of types that can not be uniquely identified at static analysis. They should at that point provide a hint for `Source` that a different [[type]] might be used.
 
 ## Sources
 A source provides reading methods for a funneler, from reading primitive values to starting a new object. The methods grossly line up with the sink, but for beginning and ending of nested objects, they may provide substitute types. The list source serves as an example of how the next token in the stream is read as a type in order to guide unfunneling,
