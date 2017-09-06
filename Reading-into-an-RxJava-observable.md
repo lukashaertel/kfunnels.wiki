@@ -1,4 +1,4 @@
-The `tests` project contains [an example](https://github.com/lukashaertel/kfunnels/blob/master/tests/src/main/kotlin/eu/metatools/kfunnels/tests/Rx.kt) of how to repeatedly stream into an observable. A higher order function is used that takes a source provider (rather than a source), which is then used and read once a subscriber is registered.
+The `tests` project contains [an example](https://github.com/lukashaertel/kfunnels/blob/master/tests/src/main/kotlin/eu/metatools/kfunnels/tests/Rx.kt) of how to repeatedly stream into an observable. A higher order function is used that takes a source provider (rather than a source), which is then used and read once a subscriber is registered. For an explanation of the higher order concept, see [[abstract data reading]].
 
 ```kotlin
 fun main(args: Array<String>) {
