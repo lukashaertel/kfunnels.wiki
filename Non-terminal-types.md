@@ -15,5 +15,8 @@ Serialized data formats must carry type information if the type is not terminal.
 
 The method `forInstance` prepares the expected type with the actual instance type, keeping all the generic arguments in place.
 
+
+As a footnote, the `Type` objects serialized form can be parsed using `Type.parse`.
+
 ## Sealed classes
 In Kotlin, sealed classes provide a method of describing a type with limited outcome of implementations. With annotation processing this is sadly not traceable. If space is a concern, the type may be checked for the explicit instance, and instead of using the `forInstance` method, some constant for disambiguation may be utilized.
