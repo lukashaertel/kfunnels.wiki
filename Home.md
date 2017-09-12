@@ -13,4 +13,4 @@ Decomposition is usually provided by the proper module, but if a different varia
 Inference cannot detect all types that are required, for configuration options see [[Type]].
 
 ## Use cases
-kfunnels provides some use cases that are probably more well known, some are described in [[JSON deseiralization]] and [[Reading into an RxJava observable]].
+kfunnels provides some use cases that are probably more well known, some are described in [[JSON deseiralization]] and [[Reading into an RxJava observable]]. Using kfunnels on Android is moved to a [different repository](https://github.com/lukashaertel/kfunnels-android).
